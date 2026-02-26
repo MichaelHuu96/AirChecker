@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AIRCHECKER_DB_PATH": "../airchecker.db"
+  },
+  "Host": {
+    "LocalHttpPort": 8000,
+    "CORS": "http://localhost:5173",
+    "CORSCredentials": false
+  }
+}

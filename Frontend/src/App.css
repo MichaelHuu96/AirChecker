@@ -1,0 +1,113 @@
+.app-shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.top-nav {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.nav-link {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #2b3340;
+  border-radius: 8px;
+  background: #121825;
+  color: #d7e0f0;
+}
+
+.nav-link.active {
+  background: #3559e0;
+  border-color: #3559e0;
+  color: #ffffff;
+}
+
+.page-header h1 {
+  margin: 0;
+}
+
+.page-header p {
+  margin-top: 0.45rem;
+  color: #9bb0cf;
+}
+
+.status {
+  margin-top: 1rem;
+  color: #9bb0cf;
+}
+
+.status.error {
+  color: #ff7d7d;
+}
+
+.metrics-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.8rem;
+}
+
+.metric-card {
+  background: #111827;
+  border: 1px solid #233049;
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+
+.metric-label {
+  margin: 0;
+  color: #8ca2c5;
+  font-size: 0.9rem;
+  }
+
+.metric-value {
+  margin: 0.35rem 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  }
+
+.metric-hint {
+  margin: 0;
+  color: #98c4ff;
+}
+
+.panel {
+  margin-top: 1rem;
+  background: #111827;
+  border: 1px solid #233049;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.4rem 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 340px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  border-bottom: 1px solid #273653;
+  text-align: left;
+}
